@@ -21,6 +21,7 @@ This table is generated from each prompt's front matter by `scripts/update_promp
 | Prompt | Category | Version | Updated | Words | Description |
 |--------|----------|---------|---------|-------|-------------|
 | [code-refactoring-plan](./prompts/code-refactoring-plan.md) | development-workflow | 1.1.0 | 2026-08-28 | 1594 | Analyze code smells and technical debt, producing a prioritized refactoring roadmap. |
+| [code-review-checklist](./prompts/code-review-checklist.md) | development-workflow | 1.0.0 | 2026-12-25 | 745 | Give a beginner a short, file-specific checklist for reviewing a change and resolving doubts before approval. |
 | [file-organization-refactoring](./prompts/file-organization-refactoring.md) | development-workflow | 1.1.2 | 2026-08-28 | 1591 | Reorganize project files and folders safely with tested, incremental migrations. |
 | [prove-your-tests-can-fail](./prompts/prove-your-tests-can-fail.md) | development-workflow | 1.0.0 | 2026-08-28 | 865 | Verify that tests can actually fail, catching assertions that pass no matter what the code does. |
 | [test-suite-generator](./prompts/test-suite-generator.md) | development-workflow | 1.2.0 | 2026-08-28 | 1598 | Generate a comprehensive test suite with unit, integration and e2e coverage, plus skipped-test cleanup. |
